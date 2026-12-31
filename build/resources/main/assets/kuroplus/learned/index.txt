@@ -1,0 +1,9 @@
+1797628449821
+swordbot-reset-2.bin
+swordbot-reset-legit-2.bin
+swordbot-reset-smp-2.bin
+swordbot-reset-smp-legit-2.bin
+swordbot-sense-2.bin
+swordbot-sense-legit-2.bin
+swordbot-sense-smp-2.bin
+swordbot-sense-smp-legit-2.bin

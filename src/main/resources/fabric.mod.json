@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "kuroplus",
+  "version": "2.0.0-s38-cracked",
+  "name": "Kuro Client",
+  "description": "Kuro+ offline build.",
+  "environment": "client",
+  "license": "GPL-2.0-only",
+  "entrypoints": {
+    "client": ["net.kurocrack.KuroCrackMod"]
+  },
+  "mixins": ["kuroplus.mixins.json"],
+  "accessWidener": "kuroplus.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": ">=0.141.1+1.21.11",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  },
+  "jars": [
+    {"file": "META-INF/jars/client-api-1.0.0.jar"},
+    {"file": "META-INF/jars/lwjgl-harfbuzz-3.3.3-natives-linux-arm64.jar"},
+    {"file": "META-INF/jars/lwjgl-harfbuzz-3.3.3-natives-linux.jar"},
+    {"file": "META-INF/jars/lwjgl-harfbuzz-3.3.3-natives-macos-arm64.jar"},
+    {"file": "META-INF/jars/lwjgl-harfbuzz-3.3.3-natives-macos.jar"},
+    {"file": "META-INF/jars/lwjgl-harfbuzz-3.3.3-natives-windows-arm64.jar"},
+    {"file": "META-INF/jars/lwjgl-harfbuzz-3.3.3-natives-windows-x86.jar"},
+    {"file": "META-INF/jars/lwjgl-harfbuzz-3.3.3-natives-windows.jar"},
+    {"file": "META-INF/jars/lwjgl-harfbuzz-3.3.3.jar"},
+    {"file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-linux-arm64.jar"},
+    {"file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-linux.jar"},
+    {"file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-macos-arm64.jar"},
+    {"file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-macos.jar"},
+    {"file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-windows-arm64.jar"},
+    {"file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-windows-x86.jar"},
+    {"file": "META-INF/jars/lwjgl-nanovg-3.3.3-natives-windows.jar"},
+    {"file": "META-INF/jars/lwjgl-nanovg-3.3.3.jar"},
+    {"file": "META-INF/jars/rhino-1.7.15.jar"}
+  ]
+}
